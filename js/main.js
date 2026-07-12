@@ -27,10 +27,24 @@ if (menuToggle && navMenu) {
 
 /* CARDS DE TECNOLOGÍA */
 
+document.addEventListener("DOMContentLoaded", () => {
+  const techCards = document.querySelectorAll(".tech-card");
+
+  techCards.forEach((card) => {
+    card.addEventListener("click", () => {
+      if (window.innerWidth <= 850) {
+        card.classList.toggle("active");
+      }
+    });
+  });
+});
 const techCards = document.querySelectorAll(".tech-card");
+
+console.log(techCards);
 
 techCards.forEach((card) => {
   card.addEventListener("click", () => {
+    console.log("CLICK");
     if (window.innerWidth <= 850) {
       card.classList.toggle("active");
     }
